@@ -1,5 +1,11 @@
+# Composer
 /vendor/
-composer.lock
+/composer.lock
+
+# Bone
+bone.*
+
+# Project
 codeception.yml
 *.local
 *.phar

@@ -3,8 +3,8 @@
 [![Latest Stable Version](https://img.shields.io/packagist/v/italystrap/settings.svg)](https://packagist.org/packages/italystrap/settings)
 [![Total Downloads](https://img.shields.io/packagist/dt/italystrap/settings.svg)](https://packagist.org/packages/italystrap/settings)
 [![Latest Unstable Version](https://img.shields.io/packagist/vpre/italystrap/settings.svg)](https://packagist.org/packages/italystrap/settings)
-[![License](https://img.shields.io/packagist/l/italystrap/settings.svg)](https://packagist.org/packages/italystrap/settings)
 ![PHP from Packagist](https://img.shields.io/packagist/php-v/italystrap/settings)
+[![License](https://img.shields.io/packagist/l/italystrap/settings.svg)](https://packagist.org/packages/italystrap/settings)
 
 WordPress Settings API the OOP way
 
@@ -13,10 +13,13 @@ WordPress Settings API the OOP way
 ## Table Of Contents
 
 * [Installation](#installation)
+* [Idea of the structure](#idea-of-the-structure)
 * [Basic Usage](#basic-usage)
 * [Advanced Usage](#advanced-usage)
+* [Development](#development)
 * [Contributing](#contributing)
 * [License](#license)
+* [Credits](#credits)
 
 ## Installation
 
@@ -110,10 +113,6 @@ $settings->build();
 
 > TODO
 
-## Contributing
-
-All feedback / bug reports / pull requests are welcome.
-
 ## Development
 
 PHP 8.2 or later. PHP, Composer and the database run in the Docker containers in `.docker/`, the same environment runs in CI. `make help` lists all the targets.
@@ -132,6 +131,10 @@ make down        # Stop and remove the containers
 ```
 
 The PHP and core versions are in `.docker/test.env`.
+
+## Contributing
+
+All feedback / bug reports / pull requests are welcome.
 
 ## License
 

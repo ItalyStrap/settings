@@ -10,13 +10,14 @@
     "license": "MIT",
     "authors": [
         {
-            "name": "overclokk",
+            "name": "Enea Overclokk",
             "email": "info@overclokk.net",
             "homepage": "https://www.italystrap.com",
             "role": "Developer"
         }
     ],
-    "minimum-stability": "stable",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
     "require": {
         "php": ">=8.2",
         "italystrap/cleaner": "^1.1",
@@ -93,11 +94,11 @@
         "source": "https://github.com/ItalyStrap/settings"
     },
     "config": {
-        "sort-packages": false,
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": true,
             "infection/extension-installer": true
         },
+        "sort-packages": false,
         "platform": {
             "php": "8.2.29"
         }
